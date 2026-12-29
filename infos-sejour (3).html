@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informations pratiques, confort et tarifs — Belles Maisons Bretonnes (Saint-Pabu)</title>
+<meta name="description" content="Toutes les informations pratiques pour votre séjour à Saint-Pabu (Finistère) : jardinier, ménage, accueil personnalisé, équipements de confort, caractéristiques et tarifs par semaine.">
+<style>
+  :root {
+    --bleu: #0e3a5c;
+    --bleu-clair: #1d6fa5;
+    --sable: #f6f1e7;
+    --sable-fonce: #e7ddc9;
+    --ardoise: #33393d;
+    --gris: #6b7278;
+    --accent: #b5793a;
+    --blanc: #fff;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--sable);
+    color: var(--ardoise);
+    line-height: 1.65;
+  }
+  header {
+    background: var(--bleu);
+    color: var(--blanc);
+    padding: 28px 20px 24px;
+    text-align: center;
+    border-bottom: 4px solid var(--accent);
+  }
+  .lien-retour-site {
+    display: inline-block;
+    color: var(--blanc);
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    text-decoration: none;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 0.92rem;
+    margin-bottom: 14px;
+    transition: background 0.2s;
+  }
+  .lien-retour-site:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  header h1 {
+    margin: 6px 0 8px;
+    font-size: 1.85rem;
+    font-weight: 700;
+  }
+  header p.sous-titre {
+    margin: 0 auto;
+    max-width: 720px;
+    color: #e7ddc9;
+    font-size: 1.05rem;
+  }
+  nav.sommaire {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 16px;
+    background: #0a2c47;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+  nav.sommaire a {
+    color: var(--blanc);
+    background: var(--bleu-clair);
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  nav.sommaire a:hover {
+    background: var(--accent);
+  }
+  main {
+    max-width: 1050px;
+    margin: 34px auto 50px;
+    padding: 0 18px;
+  }
+  .bloc-rubrique {
+    background: var(--blanc);
+    border: 1px solid var(--sable-fonce);
+    border-left: 6px solid var(--bleu);
+    border-radius: 12px;
+    padding: 28px 30px;
+    margin-bottom: 32px;
+    box-shadow: 0 2px 10px rgba(14, 58, 92, 0.06);
+    scroll-margin-top: 76px;
+  }
+  .bloc-rubrique h2 {
+    color: var(--bleu);
+    margin-top: 0;
+    font-size: 1.48rem;
+    border-bottom: 2px solid var(--sable);
+    padding-bottom: 10px;
+  }
+  .bloc-rubrique h3 {
+    color: var(--bleu-clair);
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 1.12rem;
+  }
+  .bloc-rubrique ul {
+    padding-left: 22px;
+  }
+  .bloc-rubrique li {
+    margin-bottom: 9px;
+  }
+  .encadre-doux {
+    background: var(--sable);
+    border: 1px solid var(--sable-fonce);
+    border-radius: 8px;
+    padding: 15px 18px;
+    margin-top: 18px;
+  }
+  .grille-2-colonnes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 18px;
+  }
+  .carte-info {
+    background: var(--sable);
+    border: 1px solid var(--sable-fonce);
+    border-radius: 8px;
+    padding: 16px 20px;
+  }
+  .carte-info h3 {
+    margin-top: 0;
+  }
+  .carte-info ul {
+    margin-bottom: 0;
+  }
+  .tableau-tarifs {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--blanc);
+    border: 1px solid var(--sable-fonce);
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+  }
+  .tableau-tarifs th {
+    background: var(--bleu);
+    color: var(--blanc);
+    text-align: left;
+    padding: 10px 12px;
+  }
+  .tableau-tarifs td {
+    border-bottom: 1px solid var(--sable-fonce);
+    padding: 8px 12px;
+  }
+  .tableau-tarifs tr:nth-child(even) td {
+    background: #faf7f2;
+  }
+  .badge-reserve {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--blanc);
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 12px;
+    font-size: 0.84rem;
+    margin-left: 6px;
+  }
+  .retour-haut {
+    display: inline-block;
+    margin-top: 16px;
+    color: var(--bleu-clair);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .retour-haut:hover {
+    text-decoration: underline;
+  }
+  footer {
+    background: var(--bleu);
+    color: #e7ddc9;
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.95rem;
+  }
+  footer a {
+    color: var(--blanc);
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="lien-retour-site" href="https://belles-maisons-bretonnes.fr/">← Retour aux photos de la maison</a>
+  <h1>Belles Maisons Bretonnes — Saint-Pabu</h1>
+  <p class="sous-titre">Les coulisses de votre séjour, nos attentions sur place, les équipements de confort et les tarifs par semaine</p>
+</header>
+
+<nav class="sommaire" aria-label="Sommaire des rubriques">
+  <a href="#jardinier">Jardinier</a>
+  <a href="#menage">Ménage</a>
+  <a href="#accueil">Accueil</a>
+  <a href="#confort">Confort</a>
+  <a href="#caracteristiques">Caractéristiques</a>
+  <a href="#prix">Prix par semaine</a>
+</nav>
+
+<main>
+
+  <!-- 1. JARDINIER -->
+  <section id="jardinier" class="bloc-rubrique">
+    <h2>Le secret de notre jardin breton : le passage de notre jardinier</h2>
+    <p>Pour que votre séjour soit une totale immersion dans la douceur de vivre bretonne, <strong>Remy</strong>, notre jardinier de confiance, veille amoureusement sur l'écrin de verdure qui entoure la maison.</p>
+    <p>Loin d'être une simple corvée, son travail est un véritable savoir-faire pour préserver l'esprit de notre propriété. Voici un aperçu de ce qu'il prépare en coulisses pour votre confort :</p>
+    <ul>
+      <li><strong>Le tapis vert sous vos pieds :</strong> Il tond et soigne la pelouse pour que les enfants puissent y jouer pieds nus et que vous puissiez y installer vos chaises longues dès le premier rayon de soleil.</li>
+      <li><strong>Le réveil des hortensias :</strong> Fleurs reines de la Bretagne, elles demandent une attention de chaque instant. Il les taille au bon moment, les nourrit et veille à ce que leurs nuances de bleu, de rose ou de blanc soient éclatantes pour votre arrivée.</li>
+      <li><strong>Le charme des murets et des parterres :</strong> Il désherbe manuellement et nettoie les abords des colonnes et sculptures du XVIII<sup>e</sup> siècle, pour mettre en valeur le patrimoine de la maison.</li>
+      <li><strong>L'accueil des terrasses :</strong> Un coup de propre systématique est donné sur les espaces extérieurs (balayage des feuilles, nettoyage des allées) pour que vos petits-déjeuners et barbecues se fassent dans un cadre impeccable.</li>
+      <li><strong>La sécurité et l'intimité :</strong> Il veille à ce que les haies soient parfaitement entretenues pour vous garantir une tranquillité totale vis-à-vis du voisinage, tout en dégageant les accès pour que votre arrivée se fasse en toute fluidité.</li>
+    </ul>
+    <div class="encadre-doux">
+      <strong>Un petit mot sur sa présence :</strong> La nature bretonne change vite ! Pour maintenir ce paradis vert, Remy ou son frère Daniel peuvent passer généralement le <strong>vendredi matin</strong>. Très discrets et respectueux de votre tranquillité, ils se feront un plaisir de vous saluer ou de vous partager leurs meilleurs conseils sur les plantes de la région si vous les croisez. Vous n'avez rien à faire, juste à profiter de l'odeur de l'herbe coupée et de la beauté du paysage !
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+  <!-- 2. MÉNAGE -->
+  <section id="menage" class="bloc-rubrique">
+    <h2>Ici, on prend soin de vos vacances (et de notre maison) !</h2>
+    <p>Pour que votre séjour en Bretagne commence sous les meilleurs auspices, <strong>Michelle</strong>, notre professionnelle de la maison, a préparé les lieux avec tout son cœur. Bien plus qu'un simple ménage, elle réalise un véritable rituel d'accueil pour que vous vous sentiez immédiatement chez vous :</p>
+    <ul>
+      <li><strong>Un grand bol d'air pur :</strong> Dès son arrivée, elle ouvre grand les fenêtres pour faire entrer l'air iodé de notre belle côte et chasser l'humidité bretonne.</li>
+      <li><strong>Le sens du détail :</strong> Elle inspecte chaque recoin, astique les boiseries, fait briller les vitres (pour que vous ne ratiez rien du paysage !) et veille à ce que la cuisine soit impeccable, prête à accueillir vos crêpes et plateaux de fruits de mer.</li>
+      <li><strong>Le confort avant tout :</strong> C'est elle qui prépare vos lits comme à l'hôtel, dispose les serviettes moelleuses, met en place les draps du dessous, vous laisse à insérer la couette et s'assure que tout le linge sente bon le frais.</li>
+      <li><strong>Une maison saine :</strong> Elle privilégie des produits respectueux de l'environnement pour préserver notre belle nature bretonne tout en vous garantissant une hygiène irréprochable.</li>
+    </ul>
+    <p>Une fois sa magie opérée, elle referme doucement, allume une petite lumière chaleureuse si le temps est couvert, et vous laisse les clés d'un séjour parfait.</p>
+    <div class="encadre-doux">
+      Si vous appréciez son travail, n'hésitez pas à lui laisser un petit mot sur la table avant votre départ, cela lui fera un immense plaisir !
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+  <!-- 3. ACCUEIL -->
+  <section id="accueil" class="bloc-rubrique">
+    <h2>Un accueil chaleureux pour de bonnes vacances</h2>
+    <p>Parce que les vacances commencent dès le portail passé, <strong>Stéphane</strong> est la personne clé de votre séjour.</p>
+    <p>Bien plus qu'un simple intermédiaire, c'est un véritable ambassadeur de notre maison et de notre belle région. Son rôle ? Veiller à ce que votre transition vers le mode « vacances » se fasse dans la douceur et la convivialité. Voici tout ce qu'il orchestre pour vous, avant même que vous ne posiez vos valises :</p>
+    <ul>
+      <li><strong>Le rituel de la maison prête :</strong> Avant votre arrivée, il inspecte minutieusement la maison. Il ouvre les volets pour laisser entrer la lumière bretonne, active le chauffage ou la ventilation selon la saison, et s'assure que tout est bien à sa place.</li>
+      <li><strong>L'art de la bienvenue :</strong> À votre arrivée, il vous réserve un accueil personnalisé. Pas de boîte à clés impersonnelle ici ! Il prend le temps de vous faire faire le tour du propriétaire, vous explique le fonctionnement des équipements (du spa au fonctionnement des plaques, en passant par le Wi-Fi) pour que vous vous sentiez immédiatement chez vous.</li>
+      <li><strong>La mine d'or des bons plans locaux :</strong> C'est votre guide local privé. Il partage avec vous ses coins secrets : le meilleur artisan crêpier du coin, le jour du marché à ne pas manquer, la crique abritée du vent ou le sentier de randonnée (GR34) à faire absolument au coucher du soleil.</li>
+      <li><strong>Un ange gardien en coulisses :</strong> Pendant tout votre séjour, il reste disponible et réactif en cas de question ou de petit imprévu technique. C'est la garantie pour vous de passer des vacances sereines, en sachant qu'un habitant de la région veille sur votre confort.</li>
+      <li><strong>Le départ sans stress :</strong> Le jour du départ, il revient pour recueillir vos impressions, s'assurer que vous repartez des étoiles plein les yeux, et faciliter les dernières formalités pour que votre retour se fasse en toute décontraction.</li>
+    </ul>
+    <div class="encadre-doux">
+      <strong>En résumé :</strong> Stéphane met tout son cœur à rendre votre séjour unique. N'hésitez pas à solliciter ses conseils dès votre arrivée, il adore partager son amour pour la Bretagne !
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+  <!-- 4. CONFORT -->
+  <section id="confort" class="bloc-rubrique">
+    <h2>Pour votre confort (en ordre alphabétique)</h2>
+    <div class="grille-2-colonnes">
+      <div class="carte-info">
+        <ul>
+          <li>Abri de piscine</li>
+          <li>Aspirateur</li>
+          <li>Bain hydromassant extérieur : 4 personnes</li>
+          <li>Barbecue</li>
+          <li>Cafetière électrique</li>
+          <li>Chemin vers la plage</li>
+          <li>Cheminée</li>
+          <li>Colonnes de Bourgogne</li>
+          <li>Fontaine</li>
+          <li>Jacuzzi</li>
+          <li>Lave-vaisselle</li>
+          <li>Machine à laver</li>
+          <li>Machines à café</li>
+          <li>Maison de vacances : 180 m²</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <ul>
+          <li>Maison non-fumeur</li>
+          <li>Meubles de jardin</li>
+          <li>Mobilier de jardin plus</li>
+          <li>Panorama sur l'eau</li>
+          <li>Parking gratuit sur place : 5 places</li>
+          <li>Plantations et fleurs</li>
+          <li>Plaque de cheminée ancienne</li>
+          <li>Piscine extérieure privée : 50 m²</li>
+          <li>Sauna</li>
+          <li>Sèche-linge</li>
+          <li>Terrain naturel/aménagé : 20 000 m²</li>
+          <li>Vue mer</li>
+          <li>Wi-Fi</li>
+        </ul>
+      </div>
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+  <!-- 5. CARACTÉRISTIQUES -->
+  <section id="caracteristiques" class="bloc-rubrique">
+    <h2>Informations sur la location de vacances</h2>
+    <div class="grille-2-colonnes">
+      <div class="carte-info">
+        <h3>Construction et capacité</h3>
+        <ul>
+          <li>Matériau de construction en pierre</li>
+          <li>Panorama sur l'eau</li>
+          <li>Animaux domestiques : 0</li>
+          <li>Construction (année) : 1980</li>
+          <li>Rénovation (année) : 2025</li>
+          <li>Note de qualité : 4,5 / 5</li>
+          <li>Lits pour adultes : 10</li>
+          <li>Lits pour enfants : 0</li>
+          <li>Enfant gratuit (jusqu'à 4 ans) : 1</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <h3>Équipements à votre disposition</h3>
+        <ul>
+          <li>Piscine extérieure privée chauffée : 50 m² (avril – fin septembre)</li>
+          <li>1 TV</li>
+          <li>Internet (Wi-Fi)</li>
+          <li>Nombre de chaises hautes : 4</li>
+          <li>Nombre de lits bébé : 1</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <h3>Les chambres (2 couchages chacune)</h3>
+        <ul>
+          <li>Chambre n° 1 : lit(s) simple(s) (2 couchages)</li>
+          <li>Chambre n° 2 : lit(s) simple(s) (2 couchages)</li>
+          <li>Chambre n° 3 : lit(s) simple(s) (2 couchages)</li>
+          <li>Chambre n° 4 : lit(s) simple(s) (2 couchages)</li>
+          <li>Chambre n° 5 : lit(s) simple(s) (2 couchages)</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <h3>Salles de bains et toilettes</h3>
+        <ul>
+          <li>Salle de bains n° 1 : eau chaude/froide, douche et bain</li>
+          <li>Salle de bains n° 2 : eau chaude/froide, douche</li>
+          <li>Salle de bains n° 3 : eau chaude/froide, baignoire</li>
+          <li>Salle de bains n° 4 : eau chaude/froide, douche</li>
+          <li>Salle de bains n° 5 : eau chaude/froide, douche</li>
+          <li>Toilettes n° 1 : master bedroom</li>
+          <li>Toilettes n° 2 : accueil</li>
+          <li>Toilettes n° 3 : couloir</li>
+          <li>Toilettes n° 4 : 1<sup>er</sup> étage</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <h3>Cuisine, lavage et chauffage</h3>
+        <ul>
+          <li>Cuisinière électrique et four : 3 plaques de cuisson</li>
+          <li>Réfrigérateur, congélateur (50 L), hotte aspirante</li>
+          <li>Cafetière électrique, four à micro-ondes</li>
+          <li>Lave-vaisselle, machine à laver, sèche-linge, aspirateur</li>
+          <li>Isolé pour l'hiver, chauffage central, cheminée (fermée)</li>
+          <li>Ballon thermodynamique, pompe à chaleur, panneaux solaires</li>
+        </ul>
+      </div>
+      <div class="carte-info">
+        <h3>Extérieur et distances depuis la maison</h3>
+        <ul>
+          <li>Terrain naturel/aménagé : 20 000 m²</li>
+          <li>Terrasse ouverte et couverte, meubles de jardin, barbecue, 10 chaises longues</li>
+          <li>Parking gratuit sur place : 5 places</li>
+          <li>Côte rocheuse / lieu de pêche : 40 m</li>
+          <li>Restaurant le plus proche : 300 m</li>
+          <li>Plage de sable : 1 000 m • Commerces : 1 100 m</li>
+          <li>Habitation la plus proche : 200 m</li>
+          <li>Golf : 20 km • Brest : 22 km • Aéroport BES : 30 km</li>
+        </ul>
+      </div>
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+  <!-- 6. PRIX PAR SEMAINE -->
+  <section id="prix" class="bloc-rubrique">
+    <h2>Trouvez votre semaine — Premium quality ★★★★★</h2>
+    <p><em>R = Réservé</em></p>
+    <div class="grille-2-colonnes">
+      <table class="tableau-tarifs">
+        <thead>
+          <tr><th>Sem.</th><th>Période (S1 – S26)</th><th>Tarif</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>01</td><td>2 janvier – 8 janvier</td><td>757 €</td></tr>
+          <tr><td>02</td><td>9 janvier – 15 janvier</td><td>825 €</td></tr>
+          <tr><td>03</td><td>16 janvier – 22 janvier</td><td>852 €</td></tr>
+          <tr><td>04</td><td>23 janvier – 29 janvier</td><td>852 €</td></tr>
+          <tr><td>05</td><td>30 janvier – 5 février</td><td>852 €</td></tr>
+          <tr><td>06</td><td>6 février – 12 février</td><td>852 €</td></tr>
+          <tr><td>07</td><td>13 février – 19 février</td><td>852 €</td></tr>
+          <tr><td>08</td><td>20 février – 26 février</td><td>852 €</td></tr>
+          <tr><td>09</td><td>27 février – 5 mars</td><td>852 €</td></tr>
+          <tr><td>10</td><td>6 mars – 12 mars</td><td>852 €</td></tr>
+          <tr><td>11</td><td>13 mars – 19 mars</td><td>—</td></tr>
+          <tr><td>12</td><td>20 mars – 26 mars</td><td>971 € <span class="badge-reserve">Réservé</span></td></tr>
+          <tr><td>13</td><td>27 mars – 2 avril</td><td>971 € <span class="badge-reserve">Réservé</span></td></tr>
+          <tr><td>14</td><td>3 avril – 9 avril</td><td>1 085 €</td></tr>
+          <tr><td>15</td><td>10 avril – 16 avril</td><td>1 085 €</td></tr>
+          <tr><td>16</td><td>17 avril – 23 avril</td><td>1 085 €</td></tr>
+          <tr><td>17</td><td>24 avril – 30 avril</td><td>1 085 €</td></tr>
+          <tr><td>18</td><td>1<sup>er</sup> mai – 7 mai</td><td>1 110 €</td></tr>
+          <tr><td>19</td><td>8 mai – 14 mai</td><td>1 110 €</td></tr>
+          <tr><td>20</td><td>15 mai – 21 mai</td><td>1 130 €</td></tr>
+          <tr><td>21</td><td>22 mai – 28 mai</td><td>1 130 €</td></tr>
+          <tr><td>22</td><td>29 mai – 4 juin</td><td>1 231 €</td></tr>
+          <tr><td>23</td><td>5 juin – 11 juin</td><td>1 232 €</td></tr>
+          <tr><td>24</td><td>12 juin – 18 juin</td><td>1 229 €</td></tr>
+          <tr><td>25</td><td>19 juin – 25 juin</td><td>1 229 €</td></tr>
+          <tr><td>26</td><td>26 juin – 2 juillet</td><td>1 599 €</td></tr>
+        </tbody>
+      </table>
+
+      <table class="tableau-tarifs">
+        <thead>
+          <tr><th>Sem.</th><th>Période (S27 – S52)</th><th>Tarif</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>27</td><td>3 juillet – 9 juillet</td><td>1 943 €</td></tr>
+          <tr><td>28</td><td>10 juillet – 16 juillet</td><td>2 287 €</td></tr>
+          <tr><td>29</td><td>17 juillet – 23 juillet</td><td>2 304 €</td></tr>
+          <tr><td>30</td><td>24 juillet – 30 juillet</td><td>2 304 €</td></tr>
+          <tr><td>31</td><td>31 juillet – 6 août</td><td>2 304 €</td></tr>
+          <tr><td>32</td><td>7 août – 13 août</td><td>2 304 €</td></tr>
+          <tr><td>33</td><td>14 août – 20 août</td><td>2 238 €</td></tr>
+          <tr><td>34</td><td>21 août – 27 août</td><td>2 290 €</td></tr>
+          <tr><td>35</td><td>28 août – 3 septembre</td><td>1 204 €</td></tr>
+          <tr><td>36</td><td>4 septembre – 10 septembre</td><td>1 231 €</td></tr>
+          <tr><td>37</td><td>11 septembre – 17 septembre</td><td>1 231 €</td></tr>
+          <tr><td>38</td><td>18 septembre – 24 septembre</td><td>852 €</td></tr>
+          <tr><td>39</td><td>25 septembre – 1<sup>er</sup> octobre</td><td>852 €</td></tr>
+          <tr><td>40</td><td>2 octobre – 8 octobre</td><td>1 117 €</td></tr>
+          <tr><td>41</td><td>9 octobre – 15 octobre</td><td>1 117 €</td></tr>
+          <tr><td>42</td><td>16 octobre – 22 octobre</td><td>1 117 €</td></tr>
+          <tr><td>43</td><td>23 octobre – 29 octobre</td><td>1 117 €</td></tr>
+          <tr><td>44</td><td>30 octobre – 5 novembre</td><td>852 €</td></tr>
+          <tr><td>45</td><td>6 novembre – 12 novembre</td><td>852 €</td></tr>
+          <tr><td>46</td><td>13 novembre – 19 novembre</td><td>852 €</td></tr>
+          <tr><td>47</td><td>20 novembre – 26 novembre</td><td>852 €</td></tr>
+          <tr><td>48</td><td>27 novembre – 3 décembre</td><td>852 €</td></tr>
+          <tr><td>49</td><td>4 décembre – 10 décembre</td><td>852 €</td></tr>
+          <tr><td>50</td><td>11 décembre – 17 décembre</td><td>1 085 €</td></tr>
+          <tr><td>51</td><td>18 décembre – 24 décembre</td><td>1 215 €</td></tr>
+          <tr><td>52</td><td>25 décembre – 31 décembre</td><td>1 215 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="encadre-doux">
+      <p><strong>À régler à l'arrivée :</strong> ménage 150 €, draps et serviettes 12 €/pers., taxe de séjour 4 €/pers./jour, entretien piscine et jacuzzi 15 €/jour, électricité.</p>
+      <p style="margin-bottom:0;"><strong>Exemple pratique :</strong> La semaine du 1<sup>er</sup> au 7 mai à 1 110 € pour 10 personnes revient à 15,80 €/pers./jour + 8 €/pers./jour (à l'arrivée), soit 23,80 €/jour/pers.</p>
+    </div>
+    <a class="retour-haut" href="#">↑ Haut de page</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>Belles Maisons Bretonnes — Saint-Pabu, Région des Abers (Finistère)</p>
+  <p><a href="https://belles-maisons-bretonnes.fr/">← Retourner sur la page principale et les 35 photos</a></p>
+</footer>
+
+</body>
+</html>
